@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../style.css">
+        <title>Formulário</title>
+    </head>
+    <body>
+        <main class="container">
+            <section class="form_box" aria-label="Formulário de contato">
+                <h2 class="title">Envie sua mensagem</h2>
+                <form method="get" autocomplete="on">
+                    <input type="text" name="nome" id="nome" placeholder="Nome" required aria-label="Nome">
+                    <input type="email" name="email" id="email" placeholder="E-mail" required aria-label="E-mail">
+                    <textarea name="mensagem" id="mensagem" placeholder="Mensagem" required aria-label="Mensagem"></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </section>
+        </main>
+    <script src="form.js"></script>
+    </body>
+</html>
